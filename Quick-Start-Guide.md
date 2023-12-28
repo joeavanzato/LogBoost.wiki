@@ -59,4 +59,4 @@ Now that we have an updated indicator database, we can use this for enrichment b
 * Enriching a CSV file containing an  IP Address (either in a known column or dynamically)
 * Enriching with Geolocation/ASN/DNS/Threat Indicators
 * Enriching multiple files simultaneously
-* Building and Updating the Threat Indicator Database
+* Building, Updating and Utilizing the Threat Indicator Database during enrichment
