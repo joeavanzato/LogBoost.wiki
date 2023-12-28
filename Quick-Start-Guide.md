@@ -13,4 +13,5 @@ This command will perform the following actions:
 * Look for MaxMind API key in environment variable first, then inside mm_api.txt within the current working directory
 * Download MaxMind Database to CWD if they do not exist using the discovered API key
 * Iterate through all discovered CSVs looking for column "IPAddress"
-> * fs
+> * For each record, the IPAddress column is inspected - if it is determined to be a valid IP address, that value is enriched using both the downloaded MaxMind Databases as well as a live DNS reverse lookup.
+* The enriched output will be stored using the original filename but inside a directory named "output".
