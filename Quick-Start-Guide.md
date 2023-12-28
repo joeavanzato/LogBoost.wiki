@@ -52,7 +52,7 @@ Now that we have an updated indicator database, we can use this for enrichment b
 
 `LogBoost.exe -logdir "logs" -regex -dns -combine -useti`
 
-Now we have covered the following topics:
+**Now we have covered the following topics:**
 
 * Enriching a CSV file containing an  IP Address (either in a known column or dynamically)
 * Enriching with Geolocation/ASN/DNS/Threat Indicators
