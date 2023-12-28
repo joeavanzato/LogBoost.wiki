@@ -11,3 +11,7 @@ In this case, our kv separator is ":" and our pair delimiter is "|".  We can pro
 `LogBoost.exe -separator ":" -delimiter "|" -logdir "logs"`
 
 When parsing KV-style logging, we can also use the '-fullparse' parameter to tell LogBoost to check the entirety of each file for all possible keys - if we don't use this, LogBoost will only use primary keys detected in the first-line of the file and all 'extra' keys will be stored in a single column named "EXTRA_KEYS" as a basic string.
+
+If the provided delimiter or separator is a 'special character' in regex, it will need to be escaped with a backslash, such as below:
+
+`LogBoost.exe -separator ":" -delimiter "\|" -logdir "logs"`
