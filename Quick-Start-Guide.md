@@ -35,6 +35,7 @@ LogBoost also features a '-combine' flag which can be used to combine outputs th
 DNS information for each IP address is stored in a local cache (dns.cache directory) - this is stored indefinitely up to a 1 GB cache size until over-writing begins - this cache is used for all future enrichment purposes.  If you wish to re-query existing values, just delete 'dns.cache' directory.
 
 **Incorporating Open-Source Indicator Intelligence**
+
 LogBoost is capable of enriching IP addresses with text-based indicator feeds - feed_config.json contains the relevant feeds as well as the tag that will be used when hits are detected in source files.  To build the Threat Intelligence Database for the first time, use the following:
 
 `LogBoost.exe -buildti`
