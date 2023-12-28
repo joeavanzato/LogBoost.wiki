@@ -15,3 +15,7 @@ This command will perform the following actions:
 * Iterate through all discovered CSVs looking for column "IPAddress"
     * For each record, the IPAddress column is inspected - if it is determined to be a valid IP address, that value is enriched using both the downloaded MaxMind Databases as well as a live DNS reverse lookup.
 * The enriched output will be stored using the original filename but inside a directory named "output".
+
+If we are unsure of which column an IP address will be stored in or if the column isn't a 'clean' IP address value, we can use regex to identify the first non-private IP address in each record like below;
+
+`LogBoost.exe -logdir "logs" -regex -dns`
