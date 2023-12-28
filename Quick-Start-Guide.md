@@ -4,6 +4,7 @@ LogBoost always outputs to CSV format - the CSV will contain all detected 'keys'
 
 For all examples below, I assume that LogBoost.exe is located in the current working directory.  I will also assume that the user has acquired a free MaxMind API key and has placed that key inside a file named 
 
-As a core example, lets take a CSV where a known column contains an IP address that we wish to gain additional context on within a directory such as "logs".  For this example, lets enrich with both the MaxMind data (Country, City, ASN) as well as DNS.
+As a core example, lets take a CSV where a known column contains an IP address that we wish to gain additional context on within a directory such as "logs".  For this example, lets enrich with both the MaxMind data (Country, City, ASN) as well as DNS.  
 
 `LogBoost.exe -logdir "logs" -dns`
+This command will perform the following actions:
