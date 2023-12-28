@@ -4,7 +4,7 @@ LogBoost always outputs to CSV format - the CSV will contain all detected 'keys'
 
 For all examples below, I assume that LogBoost.exe is located in the current working directory.  I will also assume that the user has acquired a free MaxMind API key and has placed that key inside a file named mm_api.txt.
 
-Download the latest version of LogBoost.exe and feed_config.json from https://github.com/joeavanzato/LogBoost/releases/tag/dev
+Download the latest version of LogBoost.exe and feed_config.json from https://github.com/joeavanzato/LogBoost/releases/tag/prod
 
 **Enriching a CSV File containing an IP Address Column**
 
