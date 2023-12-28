@@ -47,3 +47,7 @@ Anytime you wish to update the feeds, use the following command:
 `LogBoost.exe -updateti`
 
 This will perform a download and ingestion of any new indicators - indicators are not over-written and can only be stored once.
+
+Now that we have an updated indicator database, we can use this for enrichment by adding the '-useti' flag to any command, such as below;
+
+`LogBoost.exe -logdir "logs" -regex -dns -combine -useti`
