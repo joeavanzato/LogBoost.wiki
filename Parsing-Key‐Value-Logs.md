@@ -9,3 +9,5 @@ Let's imagine we have a file in the following format:
 In this case, our kv separator is ":" and our pair delimiter is "|".  We can provide these to LogBoost like below:
 
 `LogBoost.exe -separator ":" -delimiter "|" -logdir "logs"`
+
+When parsing KV-style logging, we can also use the '-fullparse' parameter to tell LogBoost to check the entirety of each file for all possible keys - if we don't use this, LogBoost will only use primary keys detected in the first-line of the file and all 'extra' keys will be stored in a single column named "EXTRA_KEYS" as a basic string.
