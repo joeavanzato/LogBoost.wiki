@@ -51,3 +51,10 @@ This will perform a download and ingestion of any new indicators - indicators ar
 Now that we have an updated indicator database, we can use this for enrichment by adding the '-useti' flag to any command, such as below;
 
 `LogBoost.exe -logdir "logs" -regex -dns -combine -useti`
+
+Now we have covered the following topics:
+
+* Enriching a CSV file containing an  IP Address (either in a known column or dynamically)
+* Enriching with Geolocation/ASN/DNS/Threat Indicators
+* Enriching multiple files simultaneously
+* Building and Updating the Threat Indicator Database
