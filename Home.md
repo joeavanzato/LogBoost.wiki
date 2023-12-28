@@ -9,4 +9,4 @@ For handling different types of log structures, please see the following referen
 * Handling IIS/CLF/W3C/ELF
 * Handling Per-Line JSON 
 * Handling Multi-Line JSON (Cloud-Trail exports, etc)
-* [Handling Key-Value Pairs](https://github.com/joeavanzato/LogBoost/wiki/Parsing-Key%E2%80%90Value-Logs)
+* [Handling Key-Value Pairs](https://github.com/joeavanzato/LogBoost/wiki/Handling-Key%E2%80%90Value-Logs)
