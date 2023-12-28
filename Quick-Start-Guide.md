@@ -4,6 +4,12 @@ LogBoost always outputs to CSV format - the CSV will contain all detected 'keys'
 
 For all examples below, I assume that LogBoost.exe is located in the current working directory.  I will also assume that the user has acquired a free MaxMind API key and has placed that key inside a file named mm_api.txt.
 
+A free MaxMind API key for the GeoLite2 Databases can be acquired at https://www.maxmind.com/en/geolite2/signup?utm_source=kb&utm_medium=kb-link&utm_campaign=kb-create-account
+
+If you already possess the MaxMind Database files for Country, City and ASN, ensure they are stored in the same directory as LogBoost.exe as GeoLite2-Country.mmdb, GeoLite2-City.mmdb and GeoLite2-ASN.mmdb.  
+
+Alternatively, if the files are stored in a separate but accessible location, this directory can be provided to LogBoost via the '-dbdir' flag.  For example, if the databases are located at C:\MaxMindDBs but LogBoost is located in another directory, use '-dbdir "C:\MaxMindDBs"'.
+
 Download the latest version of LogBoost.exe and feed_config.json from https://github.com/joeavanzato/LogBoost/releases/tag/prod
 
 **Enriching a CSV File containing an IP Address Column**
