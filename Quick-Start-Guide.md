@@ -19,3 +19,27 @@ This command will perform the following actions:
 If we are unsure of which column an IP address will be stored in or if the column isn't a 'clean' IP address value, we can use regex to identify the first non-private IP address in each record like below;
 
 `LogBoost.exe -logdir "logs" -regex -dns`
+
+Instead of telling LogBoost to pull from a specific column, now it will attempt to use IPv4/IPv6 regex patterns to extract the first public IP address from each row and that value will be used for enrichment.
+
+**What if we have multiple files to enrich?**
+Not a problem - just stick them all in one or more subdirectories (if required - the output directories will recreate the input directory tree) and LogBoost will find all CSVs recursively in the provided input directory.
+
+LogBoost also features a '-combine' flag which can be used to combine outputs that are within the same input directory - this is useful if processing a directory containing many similar files (Exchange IIS logging, Linux var/log/auth.*, etc).  Simply add '-combine' to the input command and LogBoost will attempt to combine all outputs in each output directory.
+
+`LogBoost.exe -logdir "logs" -regex -dns -combine`
+
+DNS information for each IP address is stored in a local cache (dns.cache directory) - this is stored indefinitely up to a 1 GB cache size until over-writing begins - this cache is used for all future enrichment purposes.  If you wish to re-query existing values, just delete 'dns.cache' directory.
+
+**Incorporating Open-Source Indicator Intelligence**
+LogBoost is capable of enriching IP addresses with text-based indicator feeds - feed_config.json contains the relevant feeds as well as the tag that will be used when hits are detected in source files.  To build the Threat Intelligence Database for the first time, use the following:
+
+`LogBoost.exe -buildti`
+
+This command will initialize the database and perform an initial feed download and ingestion to the newly-created database.
+
+Anytime you wish to update the feeds, use the following command:
+
+`LogBoost.exe -updateti`
+
+This will perform a download and ingestion of any new indicators - indicators are not over-written and can only be stored once.
