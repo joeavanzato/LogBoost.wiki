@@ -25,6 +25,7 @@ If we are unsure of which column an IP address will be stored in or if the colum
 Instead of telling LogBoost to pull from a specific column, now it will attempt to use IPv4/IPv6 regex patterns to extract the first public IP address from each row and that value will be used for enrichment.
 
 **What if we have multiple files to enrich?**
+
 Not a problem - just stick them all in one or more subdirectories (if required - the output directories will recreate the input directory tree) and LogBoost will find all CSVs recursively in the provided input directory.
 
 LogBoost also features a '-combine' flag which can be used to combine outputs that are within the same input directory - this is useful if processing a directory containing many similar files (Exchange IIS logging, Linux var/log/auth.*, etc).  Simply add '-combine' to the input command and LogBoost will attempt to combine all outputs in each output directory.
