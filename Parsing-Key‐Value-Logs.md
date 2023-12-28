@@ -15,3 +15,5 @@ When parsing KV-style logging, we can also use the '-fullparse' parameter to tel
 If the provided delimiter or separator is a 'special character' in regex, it will need to be escaped with a backslash, such as below:
 
 `LogBoost.exe -separator ":" -delimiter "\|" -logdir "logs"`
+
+Failure to do so will result in a runtime-error.
