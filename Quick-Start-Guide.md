@@ -4,7 +4,7 @@ LogBoost always outputs to CSV format - the CSV will contain all detected 'keys'
 
 For all examples below, I assume that LogBoost.exe is located in the current working directory.  I will also assume that the user has acquired a free MaxMind API key and has placed that key inside a file named mm_api.txt.
 
-A free MaxMind API key for the GeoLite2 Databases can be acquired at https://www.maxmind.com/en/geolite2/signup?utm_source=kb&utm_medium=kb-link&utm_campaign=kb-create-account
+A free MaxMind API key for the GeoLite2 Databases can be acquired at https://www.maxmind.com/en/geolite2/signup?utm_source=kb&utm_medium=kb-link&utm_campaign=kb-create-account .  This key must be provided either at the commandline (-api), in a file with LogBoost.exe (mm_api.txt) or in an environment variable (MM_API) in the format $ACCOUNTID:$APIKEY, such as '-api "222111:6ij3x2_GRChRSGRAWeHuFbu4W136UDGdrLeV_sse"' or storing "222111:6ij3x2_GRChRSGRAWeHuFbu4W136UDGdrLeV_sse" as the first line of a file named mm_api.txt.
 
 If you already possess the MaxMind Database files for Country, City and ASN, ensure they are stored in the same directory as LogBoost.exe as GeoLite2-Country.mmdb, GeoLite2-City.mmdb and GeoLite2-ASN.mmdb.  
 
