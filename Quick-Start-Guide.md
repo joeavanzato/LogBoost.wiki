@@ -10,7 +10,7 @@ If you already possess the MaxMind Database files for Country, City and ASN, ens
 
 Alternatively, if the files are stored in a separate but accessible location, this directory can be provided to LogBoost via the '-dbdir' flag.  For example, if the databases are located at C:\MaxMindDBs but LogBoost is located in another directory, use '-dbdir "C:\MaxMindDBs"'.
 
-Download the latest version of LogBoost.exe and feed_config.json from https://github.com/joeavanzato/LogBoost/releases/tag/prod
+Download the latest version of LogBoost.exe and feed_config.json from https://github.com/joeavanzato/LogBoost/releases
 
 **Enriching a CSV File containing an IP Address Column**
 
